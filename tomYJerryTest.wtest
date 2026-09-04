@@ -1,0 +1,29 @@
+import tomYJerry.*
+
+describe "Tests de Tom y Jerry" {
+  test "Al inicio, la velocidad maxima de Tom es 10 (energia 50)" {
+    assert.equals(10, tom.velocidadMaxima())
+    assert.equals(50, tom.energia())
+
+    tom.comerUnRaton(jerry)
+    assert.equals(15.2, tom.velocidadMaxima())
+    assert.equals(102, tom.energia())
+  
+    tom.correrDistancia(24)
+    assert.equals(14, tom.velocidadMaxima())
+    assert.equals(90, tom.energia())
+ 
+    tom.comerUnRaton(nibbles)
+    assert.equals(18.7, tom.velocidadMaxima())
+    assert.equals(137, tom.energia())
+  
+    jerry.cumplirAnios()
+    tom.comerUnRaton(jerry)
+    assert.equals(25.9, tom.velocidadMaxima())
+    assert.equals(209, tom.energia())
+    
+    tom.correrDistancia(38)
+    assert.equals(24, tom.velocidadMaxima())
+    assert.equals(190, tom.energia())
+  }
+}
